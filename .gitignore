@@ -1,0 +1,13 @@
+# Database config
+config/koneksi.php
+
+# Environment
+.env
+.env.*
+
+# Dependency
+vendor/
+node_modules/
+
+# XAMPP / system
+xampp/
